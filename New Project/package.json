@@ -1,0 +1,16 @@
+{
+  "name": "new-exp",
+  "version": "1.0.0",
+  "description": "my project",
+  "main": "app.js",
+  "scripts": {
+    "test": "npm run",
+    "start": "nodemon app.js"
+  },
+  "author": "Akshat",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
