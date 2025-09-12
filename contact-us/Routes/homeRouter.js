@@ -1,0 +1,12 @@
+const express = require('express')
+const path = require('path');
+
+const homeRoute = express.Router();
+const rootDir = require('../utils/pathUtil');
+
+homeRoute.get("/",(req, res, next)=>{
+    console.log("Hello from Akshat");
+    res.sendFile(path.join(rootDir, 'views', 'home.html'));
+})
+
+module.exports = homeRoute;
